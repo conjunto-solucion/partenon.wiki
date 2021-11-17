@@ -14,9 +14,10 @@
 3. git push origin cambio
 4. intentar merge con main nuevamente
 
-Volver a master, y eliminar la rama extra una vez se termina:
-git checkout master
-git branch -D cambio
+* Volver a master, y eliminar la rama extra una vez se termina:
+1. git checkout master
+1. git branch -D cambio
+* Hacer pull a main para actualizar master: git pull origin main
 
 ## Nomenclatura
 Prefijo de tres letras según el tipo de cambio
