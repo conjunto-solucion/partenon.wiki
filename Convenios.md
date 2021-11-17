@@ -23,11 +23,11 @@ Volver a master, y eliminar la rama extra una vez se termina:
 
 ## Nomenclatura
 Prefijo de tres letras según el tipo de cambio
-* Rama para agregar información o líneas menores: ins-nombre-descriptivo (insert)
-* Rama para modificar código existente: upd-nombre-descriptivo (update)
-* Rama para desarrollar una característica nueva: crt-nombre-descriptivo (create)
-* Rama para desarrollar una característica existente: dev-nombre-descriptivo (develop)
-* Rama para eliminar código: del-nombre-descriptivo (delete)
-* Rama para arreglar errores: fix-nombre-descriptivo (fix)
+* Rama para agregar información o líneas menores: **ins**-nombre-descriptivo (insert)
+* Rama para modificar código existente: **upd**-nombre-descriptivo (update)
+* Rama para desarrollar una característica nueva: **crt**-nombre-descriptivo (create)
+* Rama para desarrollar una característica existente: **dev**-nombre-descriptivo (develop)
+* Rama para eliminar código: **del**-nombre-descriptivo (delete)
+* Rama para arreglar errores: **fix**-nombre-descriptivo (fix)
 
 El nombre descriptivo es de preferentemente una palabra y como máximo 3. Se escribe todo en minúscula separado por - (kebab-case).
