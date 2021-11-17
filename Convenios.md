@@ -2,22 +2,24 @@
 ![](https://i.postimg.cc/3rZJ7ngF/Git-Hub-Branches.png)
 
 ## Metodología de cambios
-* Crear una rama de cambio y posicionarse en ella: git checkout -b 'cambio'
-* Guardar localmente luego de hacer los cambios: git add [] git commit
-* Subir los cambios a una rama remota: git push origin cambio
+1. Crear una rama de cambio y posicionarse en ella: git checkout -b 'cambio'
+2. Hacer pull de main antes de trabajar: git pull origin main
+3. Guardar y subir:
+* git add []
+* git commit
+* git push origin cambio
 * Hacer pull request y esperar por confirmación
 * Hacer merge en main:
--caso 1, sin conflictos
+4. caso 1, sin conflictos
 -caso 2, conflictos:
-1. git pull origin main
-2. resolver conflictos en cada archivo
-3. git push origin cambio
-4. intentar merge con main nuevamente
+5. git pull origin main
+6. resolver conflictos en cada archivo y git push origin cambio
+7. intentar merge con main nuevamente
 
-* Volver a master, y eliminar la rama extra una vez se termina:
-1. git checkout master
-1. git branch -D cambio
-* Hacer pull a main para actualizar master: git pull origin main
+Volver a master, y eliminar la rama extra una vez se termina:
+* git checkout master
+* git branch -D cambio
+8. Hacer pull a main para actualizar master: git pull origin main
 
 ## Nomenclatura
 Prefijo de tres letras según el tipo de cambio
