@@ -1,4 +1,30 @@
 # Uso de Git y GitHub
-Especificaciones de cómo se trabajará en grupo con GitHub
-![](https://photos.app.goo.gl/GGbURTKfgRvF19oT6)
-## Hacer cualquier tipo de cambio al proyecto
+![](https://i.postimg.cc/3rZJ7ngF/Git-Hub-Branches.png)
+
+## Metodología de cambios
+* Crear una rama de cambio y posicionarse en ella: git checkout -b 'cambio'
+* Guardar localmente luego de hacer los cambios: git add [] git commit
+* Subir los cambios a una rama remota: git push origin cambio
+* Hacer pull request y esperar por confirmación
+* Hacer merge en main:
+-caso 1, sin conflictos
+-caso 2, conflictos:
+1. git pull origin main
+2. resolver conflictos en cada archivo
+3. git push origin cambio
+4. intentar merge con main nuevamente
+
+Volver a master, y eliminar la rama extra una vez se termina:
+git checkout master
+git branch -D cambio
+
+## Nomenclatura
+Prefijo de tres letras según el tipo de cambio
+* Rama para agregar información o líneas menores: insNombreDescriptivo (insert)
+* Rama para modificar código existente: updNombreDescriptivo (update)
+* Rama para desarrollar una característica nueva: crtNombreDescriptivo (create)
+* Rama para desarrollar una característica existente: devNombreDescriptivo (develop)
+* Rama para eliminar código: delNombreDescriptivo (delete)
+* Rama para arreglar errores: fixNombreDescriptivo (fix)
+
+El nombre descriptivo es de preferentemente una palabra y como máximo 3. El prefijo se escribe en minúscula y el nombre en CamelCase.
