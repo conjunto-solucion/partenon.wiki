@@ -20,3 +20,5 @@ Empieza la idea de un proyecto en la ExpoEpet. Se cambia la idea de proyecto de 
 22:00 Creamos el proyecto localmente, y lo subimos a GitHub, con la página de descripción del proyecto.
 ### 16-11-2021
 Se cambia la idea del proyecto. Se escriben los requerimientos y un primer wireframe de lo que podría ser la página de artículo
+### 17-11-2021
+Se crea la wiki de GitHub. Se implementa la estructura de árbol del proyecto.
